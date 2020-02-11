@@ -39,7 +39,7 @@ Metadata: https://www.digitaltheatreplus.com/Shibboleth.sso/Metadata
 
 Once all five steps above are completed, you and your users will be able to select your organisation from the list of Single Sign On (SSO) providers and authenticate users to access Digital Theatre+.
 
-### UK Federation process
+## UK Federation process
 
 The UK Federation Identity Provider (IdP) has already been configured for use with the Digital Theatre+ Service Provider (SP).  If your organisation uses UK Federation for Single Sign On (SSO):
 1. Digital Theatre+ will validate that organisation appears in the aggregated IdP metadata XML: http://metadata.ukfederation.org.uk/ukfederation-metadata.xml
