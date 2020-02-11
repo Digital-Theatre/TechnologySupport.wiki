@@ -28,14 +28,14 @@ Metadata: https://www.digitaltheatreplus.com/Shibboleth.sso/Metadata
 3. Digital Theatre+ technology team must add the URL to your IdP XML metadata to their SP configuration.  Digital Theatre+ use Shibboleth as a Service Provider.
 
 4. Digital Theatre+ will validate:
-    a. Your IdP has been [added to the Digital Theatre+ SP configuration](https://s3-eu-west-1.amazonaws.com/dtpserverconfiguration/shibboleth2.xml)
-    b. Your IdP XML metadata URL is accessible (using a web browser)
+    1. Your IdP has been [added to the Digital Theatre+ SP configuration](https://s3-eu-west-1.amazonaws.com/dtpserverconfiguration/shibboleth2.xml)
+    2. Your IdP XML metadata URL is accessible (using a web browser)
 
 5. The final step must not be completed until **all** of the above have been done.  Digital Theatre+ will add the following to the website management system:
-    a. add your organisation name
-    b. the URL included in the entityID parameter in your IdP XML metadata
-    c. the URL to your published IdP XML metadata
-    d. the internal Digital Theatre+ **group** account your users will be authenticated as 
+    1. add your organisation name
+    2. the URL included in the entityID parameter in your IdP XML metadata
+    3. the URL to your published IdP XML metadata
+    4. the internal Digital Theatre+ **group** account your users will be authenticated as 
 
 Once all five steps above are completed, you and your users will be able to select your organisation from the list of Single Sign On (SSO) providers and authenticate users to access Digital Theatre+.
 
@@ -44,9 +44,9 @@ Once all five steps above are completed, you and your users will be able to sele
 The UK Federation Identity Provider (IdP) has already been configured for use with the Digital Theatre+ Service Provider (SP).  If your organisation uses UK Federation for Single Sign On (SSO):
 1. Digital Theatre+ will validate that organisation appears in the aggregated IdP metadata XML: http://metadata.ukfederation.org.uk/ukfederation-metadata.xml
 2. Digital Theatre+ will add the following to the website management system:
-   a. your organisation name
-   b. the URL associated with the organisation from the entityID parameter in the [UK Federation IdP XML metadata](http://metadata.ukfederation.org.uk/ukfederation-metadata.xml)
-   c. the URL to the [UK Federation IdP XML metadata](http://metadata.ukfederation.org.uk/ukfederation-metadata.xml)
-   d. the internal Digital Theatre+ **group** account your users will be authenticated as
+   1. your organisation name
+   2. the URL associated with the organisation from the entityID parameter in the [UK Federation IdP XML metadata](http://metadata.ukfederation.org.uk/ukfederation-metadata.xml)
+   3. the URL to the [UK Federation IdP XML metadata](http://metadata.ukfederation.org.uk/ukfederation-metadata.xml)
+   4. the internal Digital Theatre+ **group** account your users will be authenticated as
 
 Once all two steps above are completed, you and your users will be able to select your organisation from the list of Single Sign On (SSO) providers and authenticate users to access Digital Theatre+.
