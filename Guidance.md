@@ -7,7 +7,7 @@
 3. **SAML** - Security Assertion Markup Language (SAML) is an open standard that allows Identity Providers (IdP) to pass authorisation credentials to Service Providers (SP).
 4. **SSO** - SAML enables Single-Sign On (SSO), a term that means users can log in once, and those same credentials can be reused to log into other service providers.
 
-## Supported Identity Providers
+## Supported Identity Providers and SAML versions
 
 1. You may use any Identity Provider which provides SAML 2.0 and provides a publically accessible Identity Provider XML metadata URL.
 2. Digital Theatre+ use Shibboleth as a Service Provider, which does not support SAML 1.1.
@@ -49,4 +49,4 @@ The UK Federation Identity Provider (IdP) has already been configured for use wi
    c. the URL to the [UK Federation IdP XML metadata](http://metadata.ukfederation.org.uk/ukfederation-metadata.xm)
    d. the internal Digital Theatre+ **group** account your users will be authenticated as.
 
-Once all five steps above are completed, you and your users will be able to select your organisation from the list of Single Sign On (SSO) providers and authenticate users to access Digital Theatre+.
+Once all two steps above are completed, you and your users will be able to select your organisation from the list of Single Sign On (SSO) providers and authenticate users to access Digital Theatre+.
