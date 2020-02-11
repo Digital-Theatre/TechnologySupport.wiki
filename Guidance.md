@@ -31,8 +31,13 @@ Metadata: https://www.digitaltheatreplus.com/Shibboleth.sso/Metadata
     a. Your IdP has been [added to the Digital Theatre+ SP configuration](https://s3-eu-west-1.amazonaws.com/dtpserverconfiguration/shibboleth2.xml)
     b. Your IdP XML metadata URL is accessible (using a web browser)
 
-5. The final step must not be completed until **all** of the above have been done.
-    a. Digital Theatre+ will (i) add your organisation name, (ii) the URL included in the entityID parameter in your IdP XML metadata, (iii) the URL to your published IdP XML metadata and (iv) the internal Digital Theatre+ account your users will be authenticated as into the Website content management system.  This will allow you to select your organisation from the list of Single Sign On (SSO) providers and authenticate users to access Digital Theatre+.
+5. The final step must not be completed until **all** of the above have been done.  Digital Theatre+ will add the following to the website management system 
+    a. add your organisation name
+    b. the URL included in the entityID parameter in your IdP XML metadata
+    c. the URL to your published IdP XML metadata
+    d. the internal Digital Theatre+ account your users will be authenticated as 
+
+Once all five steps above are completed, you and your users will be able to select your organisation from the list of Single Sign On (SSO) providers and authenticate users to access Digital Theatre+.
 
 ### UK Federation process
 
