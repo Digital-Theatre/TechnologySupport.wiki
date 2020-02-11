@@ -18,7 +18,7 @@ The current process differs depending on whether you are using [UK Access Manage
 
 ## Non-UK Federation process
 
-1. You must add our Service Provider metadata to your IdP.  The specific steps to do this will depend on the IdP solution your organisation uses.  Our Service Provider metadata is as follows:
+1. You must add our Service Provider metadata to your IdP.  The specific steps to do this will depend on the IdP solution your organisation uses.  The Digital Theatre+ Service Provider metadata is as follows:
 ```
 EntityID: https://www.digitaltheatreplus.com
 Metadata: https://www.digitaltheatreplus.com/Shibboleth.sso/Metadata
@@ -46,7 +46,7 @@ The UK Federation Identity Provider (IdP) has already been configured for use wi
 2. Digital Theatre+ will add the following to the website management system:
    a. your organisation name
    b. the URL associated with the organisation from the entityID parameter in the [UK Federation IdP XML metadata](http://metadata.ukfederation.org.uk/ukfederation-metadata.xml)
-   c. the URL to the [UK Federation IdP XML metadata](http://metadata.ukfederation.org.uk/ukfederation-metadata.xm)
-   d. the internal Digital Theatre+ **group** account your users will be authenticated as.
+   c. the URL to the [UK Federation IdP XML metadata](http://metadata.ukfederation.org.uk/ukfederation-metadata.xml)
+   d. the internal Digital Theatre+ **group** account your users will be authenticated as
 
 Once all two steps above are completed, you and your users will be able to select your organisation from the list of Single Sign On (SSO) providers and authenticate users to access Digital Theatre+.
