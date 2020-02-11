@@ -18,7 +18,7 @@ The current process differs depending on whether you are using [UK Access Manage
 
 ## Non-UK Federation process
 
-1. You must add our Service Provider metadata to your IdP.  The specific steps to do this will depend on the IdP solution your organisation uses.  The Digital Theatre+ Service Provider metadata is as follows:
+1. You must add our Service Provider metadata to your IdP.  The specific steps to do this will depend on the IdP solution your organisation uses.  Your IT team will be able to do this for you.  The Digital Theatre+ Service Provider metadata is as follows:
 ```
 EntityID: https://www.digitaltheatreplus.com
 Metadata: https://www.digitaltheatreplus.com/Shibboleth.sso/Metadata
