@@ -23,9 +23,11 @@ The current process differs depending on whether you are using [UK Access Manage
 EntityID: https://www.digitaltheatreplus.com
 Metadata: https://www.digitaltheatreplus.com/Shibboleth.sso/Metadata
 ```
-2. You must provide the URL to where you have published your Identity Provider XML metadata to Digital Theatre+.  If your IT department is unclear how to do this, usually searching on Google for the keywords '[how to publish idp metadata xml](https://www.google.com/search?source=hp&ei=j8hCXr3sGIW4lwTIjpSQDw&q=how+to+publish+idp+metadata+xml&oq=how+to+publish+idp+metadata+xml&gs_l=psy-ab.12...1325.1325..2345...0.0..0.105.193.1j1......0....2j1..gws-wiz.....8..0i362i308i154i357.463wfKe40Ts&ved=0ahUKEwj977jG6MnnAhUF3IUKHUgHBfIQ4dUDCAw)' along with your IdP software provider name will yield detailed instructions.
+2. You must provide the URL to where you have published your Identity Provider XML metadata to Digital Theatre+.  
+   1. Please [use this form to send this information to Digital Theatre+](https://forms.gle/Dij9dt8vGMDMoEa59).
+   2. If your IT department is unclear how to do this, usually searching on Google for the keywords '[how to publish idp metadata xml](https://www.google.com/search?source=hp&ei=j8hCXr3sGIW4lwTIjpSQDw&q=how+to+publish+idp+metadata+xml&oq=how+to+publish+idp+metadata+xml&gs_l=psy-ab.12...1325.1325..2345...0.0..0.105.193.1j1......0....2j1..gws-wiz.....8..0i362i308i154i357.463wfKe40Ts&ved=0ahUKEwj977jG6MnnAhUF3IUKHUgHBfIQ4dUDCAw)' along with your IdP software provider name will yield detailed instructions.  
 
-3. Digital Theatre+ technology team must add the URL to your IdP XML metadata to their SP configuration.  Digital Theatre+ use Shibboleth as a Service Provider.   Please [use this form to send this information to Digital Theatre+](https://forms.gle/Dij9dt8vGMDMoEa59).
+3. Digital Theatre+ technology team must add the URL to your IdP XML metadata to their SP configuration.  Digital Theatre+ use Shibboleth as a Service Provider.   
 
 4. Digital Theatre+ will validate:
     1. Your IdP has been [added to the Digital Theatre+ SP configuration](https://s3-eu-west-1.amazonaws.com/dtpserverconfiguration/shibboleth2.xml)
