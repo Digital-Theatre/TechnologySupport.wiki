@@ -1,4 +1,39 @@
-# Configuring your Identity Provider (IdP) to work with the Digital Theatre+ Service Provider
+# Configuring your Identity Provider to work with the Digital Theatre+ Service Provider
+
+## Key terminology
+
+1. **Identity Provider (IdP)** - this is the your responsibility.  Your IdP is where you create, maintain, and manage identity information for users while providing authentication services to relying applications within a federation or distributed network. Identity Providers offer user authentication as a service.
+2. **Service Provider (SP)** - this is the responsibility of Digital Theatre+.  As a Service Provider, Digital Theatre+ do not authenticate users but instead request authentication decisions from your Identity Provider. As a Service Providers, Digital Theatre+ relies on Identity Providers to assert the identity of a user.
+3. **SAML** - Security Assertion Markup Language (SAML) is an open standard that allows Identity Providers (IdP) to pass authorisation credentials to Service Providers (SP).
+4. **SSO** - SAML enables Single-Sign On (SSO), a term that means users can log in once, and those same credentials can be reused to log into other service providers.
+
+## Supported Identity Providers
+
+1. You may use any Identity Provider which provides SAML 2.0 and provides a publically accessible Identity Provider XML metadata URL.
+2. Digital Theatre+ use Shibboleth as a Service Provider, which does not support SAML 1.1.
 
 ## Summary of process
+
+The current process differs depending on whether you are using [UK Access Management Federation for Education and Research](https://www.ukfederation.org.uk/) or not.
+
+### Non-UK Federation process
+
+1. You must add our Service Provider metadata to your IdP.  The specific steps to do this will depend on the IdP solution your organisation uses.  Our Service Provider metadata is as follows:
+```
+EntityID: https://www.digitaltheatreplus.com
+Metadata: https://www.digitaltheatreplus.com/Shibboleth.sso/Metadata
+```
+2. You must provide the URL to where you have published your Identity Provider XML metadata to Digital Theatre+.  If your IT department is unclear how to do this, usually searching on Google for the keywords '[how to publish idp metadata xml](https://www.google.com/search?source=hp&ei=j8hCXr3sGIW4lwTIjpSQDw&q=how+to+publish+idp+metadata+xml&oq=how+to+publish+idp+metadata+xml&gs_l=psy-ab.12...1325.1325..2345...0.0..0.105.193.1j1......0....2j1..gws-wiz.....8..0i362i308i154i357.463wfKe40Ts&ved=0ahUKEwj977jG6MnnAhUF3IUKHUgHBfIQ4dUDCAw)' along with your IdP software provider name will yield detailed instructions.
+
+3. Digital Theatre+ technology team must add the URL to your IdP XML metadata to their SP configuration.  Digital Theatre+ use Shibboleth as a Service Provider.
+
+4. Digital Theatre+ will validate:
+    a. Your IdP has been [added to the Digital Theatre+ SP configuration](https://s3-eu-west-1.amazonaws.com/dtpserverconfiguration/shibboleth2.xml)
+    b. Your IdP XML metadata URL is accessible (using a web browser)
+
+5. The final step must not be completed until **all** of the above have been done, Digital Theatre+ will add your organisation name, the URL included in the entityID parameter in your IdP XML metadata, the URL to your published IdP XML metadata and the internal Digital Theatre+ account your users will be authenticated as into the Website content management system.  This will allow you to select your organisation from the list of Single Sign On (SSO) providers and authenticate users to access Digital Theatre+
+
+### UK Federation process
+
+The UK Federation Identity Provider (IdP) has already been configured for use with the Digital Theatre+ Service Provider (SP).
 
