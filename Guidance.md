@@ -11,6 +11,7 @@
 
 1. You may use any Identity Provider which is compliant with SAML 2.0 and provides a publically accessible Identity Provider XML metadata URL.
 2. Digital Theatre+ use Shibboleth as a Service Provider, which does not support SAML 1.1.
+3. Digital Theatre+ supports the [UK Access Management Federation for Education and Research](https://www.ukfederation.org.uk/) (UK Federation).
 
 ## Variance of process
 
