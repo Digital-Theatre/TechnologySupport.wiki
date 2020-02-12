@@ -14,7 +14,7 @@
 
 ## Variance of process
 
-The current process differs depending on whether you are using [UK Access Management Federation for Education and Research](https://www.ukfederation.org.uk/) or not.
+The current process differs depending on whether you are using [UK Access Management Federation for Education and Research](https://www.ukfederation.org.uk/) (UK Federation) or not.
 
 ## Non-UK Federation process
 
