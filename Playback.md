@@ -29,6 +29,8 @@ If you are experiencing video playback issues, please try the following:
 
 ## Reporting an issue to Digital Theatre+
 
+When reporting an issue to Digital Theatre+ please include the following information:
+
 1. Provide an explanation the steps required to recreate the problem you are experiencing (the more detail, the quicker we can help)
 1. Provide the URLs that are presenting the issue
 1. Confirm that cache and cookies have been cleared
