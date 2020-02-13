@@ -16,7 +16,7 @@ If you are experiencing video playback issues, please try the following:
 1. Try using an Incognito or Private browser tab
 1. Clear cache and cookies. If you need instructions how to do this, please refer to https://clear-my-cache.com/
 1. Restart your computer
-1. 1. Make sure your browser is up-to-date - check https://www.whatismybrowser.com/ - and confirm it says 'Your web browser is up to date'
+1. Make sure your browser is up-to-date - check https://www.whatismybrowser.com/ - and confirm it says 'Your web browser is up to date'
 
 ### Failure to play or stuttering video
 
@@ -27,3 +27,14 @@ If you are experiencing video playback issues, please try the following:
 1. Connect to your network using a cable rather than wireless
 1. Ensure that your graphics card drivers are up to date - your computer may be experiencing a graphics card driver issue that is interfering with video playback. Contact your computer manufacturer for help.
 
+## Reporting an issue to Digital Theatre+
+
+1. Provide an explanation the steps required to recreate the problem you are experiencing (the more detail, the quicker we can help)
+1. Provide the URLs that are presenting the issue
+1. Confirm that cache and cookies have been cleared
+1. Confirm that the computer has been restarted
+1. Confirm whether you are accessing Digital Theatre+ via EZProxy
+1. Provide the full error message that is displayed, if any
+1. Provide information about your Browser - please provide the full output of https://toolbox.googleapps.com/apps/browserinfo/
+1. Provide the information reported by your browser from this site: https://samesite-sandbox.glitch.me/
+1. Provide a copy of all messages recorded by the browser and network console. If you need instructions how to do this, please refer to https://support.happyfox.com/kb/article/882-accessing-the-browser-console-and-network-logs/
