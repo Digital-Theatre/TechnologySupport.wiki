@@ -41,3 +41,5 @@ When reporting an issue to Digital Theatre+ please include the following informa
 1. Provide information about your Browser - please provide the full output of https://toolbox.googleapps.com/apps/browserinfo/
 1. Provide the information reported by your browser from this site: https://samesite-sandbox.glitch.me/
 1. Provide a copy of all messages recorded by the browser and network console. If you need instructions how to do this, please refer to https://support.happyfox.com/kb/article/882-accessing-the-browser-console-and-network-logs/
+
+## You can [request support for technical issues via this form](https://forms.gle/UtLHsRoDCrKdBTiG8)
