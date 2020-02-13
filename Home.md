@@ -1,5 +1,6 @@
-Please refer to:
+Please refer to the following guidance:
 
-* [Guidance](Guidance) for information on setting up SSO with Digital Theatre+.
-* [Troubleshooting](Troubleshooting) for what information to send to Digital Theatre+ if you experience issues with SSO.
+* [Setting up Single Sign On (SSO)](Setting up Single Sign On (SSO))
+* [Troubleshooting Single Sign On (SSO) and Authentication](Troubleshooting Single Sign On (SSO) and Authentication)
+* [Troubleshooting Playback issues](Troubleshooting Playback issues)
 
