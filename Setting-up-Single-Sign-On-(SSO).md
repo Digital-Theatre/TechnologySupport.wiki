@@ -1,5 +1,3 @@
-# Configuring your Identity Provider to work with the Digital Theatre+ Service Provider
-
 ## Key terminology
 
 1. **Identity Provider (IdP)** - this is the your responsibility.  Your IdP is where you create, maintain, and manage identity information for users while providing authentication services to relying applications within a federation or distributed network. Identity Providers offer user authentication as a service.
