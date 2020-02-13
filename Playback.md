@@ -17,6 +17,7 @@ If you are experiencing video playback issues, please try the following:
 1. Clear cache and cookies. If you need instructions how to do this, please refer to https://clear-my-cache.com/
 1. Restart your computer
 1. Make sure your browser is up-to-date - check https://www.whatismybrowser.com/ - and confirm it says 'Your web browser is up to date'
+1. If you are connected to the Internet over Wifi, confirm that you have a strong signal (at least -50 dBm) on an uncongested channel.  If you are unsure how to do this, please consult with your local Technology representative. 
 
 ### Failure to play or stuttering video
 
