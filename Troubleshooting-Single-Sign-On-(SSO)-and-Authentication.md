@@ -1,5 +1,3 @@
-# Troubleshooting issues with Single Sign On (SSO)
-
 If you're having issues signing into Digital Theatre+ using Single Sign On (SSO) please try the following:
 
 1. Clear cache and cookies.  If you need instructions how to do this, please refer to https://clear-my-cache.com/
