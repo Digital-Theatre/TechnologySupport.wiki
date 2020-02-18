@@ -19,8 +19,10 @@ The current process differs depending on whether you are using [UK Access Manage
 
 1. You must add our Service Provider metadata to your Identity Provider.  The specific steps to do this will depend on the IdP solution your organisation uses.  Your IT team will be able to do this for you.  The Digital Theatre+ Service Provider metadata is as follows:
 ```
-EntityID: https://www.digitaltheatreplus.com
+Service Provider Name: shibboleth
+Service Provider Entity ID: https://www.digitaltheatreplus.com
 Metadata: https://www.digitaltheatreplus.com/Shibboleth.sso/Metadata
+Assertion Consumer Service (ACS) URL: https://www.digitaltheatreplus.com/Shibboleth.sso/SAML2/POST
 ```
 2. You must provide the URL to where you have published your Identity Provider XML metadata to Digital Theatre+.  
    1. Please [use this form to send this information to Digital Theatre+](https://forms.gle/Dij9dt8vGMDMoEa59).
