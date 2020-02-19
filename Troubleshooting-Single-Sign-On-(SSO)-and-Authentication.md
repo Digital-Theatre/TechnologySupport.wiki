@@ -22,9 +22,12 @@ You may wish to consider recording your web browser session using a service such
 
 ## You can [request support for technical issues via this form](https://forms.gle/UtLHsRoDCrKdBTiG8)
 
-## Error message: Message was signed, but signature could not be verified.
+## Error: Message was signed, but signature could not be verified.
 
+The certificate that was used to sign the message didn't match the one the SP expected based on metadata. That can be caused by, in order of likelihood:
 
-
+1. The certificate in the IdP metadata is different from the one being used. The IdP should change them so they match.
+1. If PKIX(CN matching with a signed root) is being used, the CN of the certificate used to sign the message is not the same as the CN expected by the KeyName of that provider's metadata.
+1. The IdP is using the wrong entityID and mistakenly trying to spoof another IdP.
 
 
