@@ -1,6 +1,13 @@
 Digital Theatre+ provides a number of options for you and your organisation to authenticate and gain access to the service.
 
-Note that these options are mutually exclusive, and cannot be used in combination.
+Note that these options are mutually exclusive, and cannot be used in combination with one another.
+
+## Summary of options
+
+1. Recommended: SSO
+2. Recommended: Username and Password
+3. IP Authentication
+4. EZProxy with IP Authentication
 
 ## Recommended authentication methods
 
@@ -9,14 +16,14 @@ Use of username and password or Single Sign On are preferred as both provide:
 * minimisation of the administrative and support burden to your organisation 
 * re-assurance that the quality of experience is not diminished by intermediaries.
 
-### Username and password
-
-1. We can provide a username and password that can be used by one or many individuals. These credentials can be associated with a non-existent email address.
-
 ### Single Sign On (SSO) using your Identity Provider (IdP)
 
 1. This allows you to use your existing authentication solution - including UK Federation, OpenAthens, Google or Shibboleth - where you authenticate your users, and provide an assertion to Digital Theatre+ that the user is permitted access.  
 2. The process for setting this up is described in [setting up single sign on](Setting-up-Single-Sign-On-(SSO))
+
+### Username and password
+
+1. We can provide a username and password that can be used by one or many individuals. These credentials can be associated with a non-existent email address.
 
 ## Other options
 
