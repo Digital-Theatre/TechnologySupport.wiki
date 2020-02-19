@@ -21,3 +21,10 @@ If the issue persists, please follow these steps to send information to Digital 
 You may wish to consider recording your web browser session using a service such as [Screencastify](https://www.screencastify.com/) which will allow you to record your web browser session for free.  You can then send this to Digital Theatre+ for reference.
 
 ## You can [request support for technical issues via this form](https://forms.gle/UtLHsRoDCrKdBTiG8)
+
+## Error message: Message was signed, but signature could not be verified.
+
+
+
+
+
