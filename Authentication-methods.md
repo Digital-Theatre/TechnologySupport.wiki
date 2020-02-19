@@ -23,7 +23,7 @@ Use of username and password or Single Sign On are preferred as both provide:
 
 ### Username and password
 
-1. We can provide a username and password that can be used by one or many individuals. These credentials can be associated with a non-existent email address.
+1. Digital Theatre+ can provide a username and password that can be used by one or many individuals. These credentials can be associated with a non-existent email address.
 
 ## Other options
 
@@ -37,7 +37,7 @@ The use of IP Authentication infers a responsibility on yourself to
 * ensure that the IP addresses provided only allow the business entity under contract access to Digital Theatre+
 * ensure the security of those networks and systems behind those IP addresses is well kept
 
-Generally we recommend against IP authentication as it is not as secure as our preferred options.  IP addresses are losing their grounding in physical locations. As IP address space fills up, access at increasingly uses dynamic IP addresses in local, non-public networks. Cloud access points and VPN tunnels are now common.   With networked mobile devices and increasingly sophisticated security threats, IP-based access cannot be recommended for use.
+Generally security experts recommend against IP authentication.  IP addresses are losing their grounding in physical locations. As IP address space fills up, access at increasingly uses dynamic IP addresses in local, non-public networks. Cloud access points and VPN tunnels are now common.   With networked mobile devices and increasingly sophisticated security threats, IP-based access cannot be recommended for use.
 
 ### EZProxy using IP Authentication
 
@@ -51,5 +51,5 @@ This is our least preferred option, as our customers experience tell us that:
 * Users expect to be able to use websites directly, rather than through an intermediary system.
 * EZProxy represents an increasingly attractive target for bad actors to perform 'man-in-the-middle' attacks. A compromised EZProxy server could be a potent attack vector into the systems of every user of a library's resources. 
 
-Additionally, looking forward we consider:
+Additionally, looking forward web development experts consider:
 * The current wave of browser development is focussed on security and privacy; systems that attempt to sit in the middle of transmission between browser and content are going to become more and more difficult to work with.
