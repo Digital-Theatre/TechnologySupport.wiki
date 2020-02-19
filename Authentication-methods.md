@@ -4,7 +4,7 @@ Note that these options are mutually exclusive, and cannot be used in combinatio
 
 ## Summary of options
 
-1. Recommended: Single Sign On (SSO) using your own Identity Provider
+1. Recommended: Single Sign On (SSO) using your Identity Provider
 2. Recommended: Username and Password
 3. IP Authentication
 4. EZProxy with IP Authentication
