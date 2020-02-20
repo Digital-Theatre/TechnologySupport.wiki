@@ -1,6 +1,6 @@
 Please note, **Digital Theatre+ does not provide technical support or advice on the implementation, configuration or maintenance of EZProxy installations**.
 
-Digital Theatre+ recommend for the most secure and usable experience, EZProxy should not be used.  Instead Single Sign On (SSO) or Username and Password access directly to the website is recommended.
+Digital Theatre+ recommend for the most secure and usable experience, EZProxy should not be used.  Instead use Single Sign On (SSO) or Username and Password directly to www.digitaltheatreplus.com.
 
 Below are a list of issues that our customers have reported to us in relation to the use of EZProxy.
 
