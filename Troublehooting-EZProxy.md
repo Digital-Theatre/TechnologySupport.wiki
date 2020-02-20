@@ -7,5 +7,7 @@ Below are a list of issues that our customers have reported to us in relation to
 ## EZproxy link results in a page full of symbols
 ### Summary of issue
 When accessing a resource, page loads random symbols and diamond-like shapes.
+#### Example
+
 ### Recommended steps
 Please refer to this [support article on help.oclc.org](https://help.oclc.org/Library_Management/EZproxy/Troubleshooting/EZproxy_link_results_in_a_page_full_of_symbols)
